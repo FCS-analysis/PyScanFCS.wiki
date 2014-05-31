@@ -7,4 +7,4 @@ You need to be signed in to edit or [create](https://github.com/paulmueller/PySc
 
 Everyone with a GitHub account can create articles in this wiki. If you wish to have your article included in the [documentation](https://github.com/paulmueller/PyScanFCS/raw/master/PyScanFCS_doc.pdf) of PyScanFCS, please [create a new issue](https://github.com/paulmueller/PyScanFCS/issues/new).
 
-Many technical details of PyScanFCS are covered by the [PyCorrFit Wiki](https://github.com/paulmueller/PyCorrFit/wiki), as the program structures is similar.
+Many technical details of PyScanFCS are covered by the [PyCorrFit Wiki](https://github.com/paulmueller/PyCorrFit/wiki), because the program structures are similar.
