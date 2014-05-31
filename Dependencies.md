@@ -6,4 +6,4 @@ This is a list of software dependencies for PyScanFCS:
     python-numpy (>= 1.6.2)
     python-pyfits
     python-scipy (>= 0.10.1)
-    python-wxgtk2.8 
+    python-wxgtk2.8 (2.8.12.1)
