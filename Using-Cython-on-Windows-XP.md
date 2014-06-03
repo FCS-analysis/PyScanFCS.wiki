@@ -22,6 +22,8 @@ to
 
     C:\Python27\include\
     
-This should enable you to compile the ~.pyx files by running the following code in PyScanFCS/src/
+This should enable you to compile the ~.pyx files by running the following code in PyScanFCS/
 
-    python compile_cython.py build_ext --inplace
+    python setup.py build_ext --inplace
+
+If that command failed due to a missing file `SFCSNumeric.c`, it means that `SFCSNumeric.pyx` was not processed by pyrex. Try to update your version of setuptools.
